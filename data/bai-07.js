@@ -429,7 +429,7 @@ addLesson({
     { c: "Bác sĩ trẻ định kê kháng sinh amoxicillin cho bé 7 tuổi quai bị thể viêm tuyến mang tai không biến chứng \"để phòng bội nhiễm\".",
       q: "Nhận xét đúng?",
       o: [
-        "Không cần: chưa có điều trị đặc hiệu, chủ yếu triệu chứng, vệ sinh miệng, ăn dễ nuốt",
+        "Không cần: chưa có điều trị đặc hiệu, chủ yếu điều trị triệu chứng, chăm sóc",
         "Đúng: kháng sinh là điều trị đặc hiệu giúp tiêu diệt virus quai bị nhanh hơn",
         "Đúng: mọi trường hợp quai bị đều có bội nhiễm vi khuẩn ở ống Stenon kèm theo",
         "Nên thay bằng corticoid liều cao để tuyến mang tai hết sưng trong 24 giờ"
@@ -459,7 +459,7 @@ addLesson({
     { c: "Phụ nữ mang thai 10 tuần chưa tiêm MMR, vừa tiếp xúc gần với con bị quai bị cách đây 2 ngày; hỏi có nên tiêm vaccine MMR ngay.",
       q: "Tư vấn phù hợp?",
       o: [
-        "Không tiêm MMR (vaccine sống, CCĐ thai); có thể dùng globulin MD trong 4 ngày đầu",
+        "Không tiêm MMR (vaccine sống, CCĐ thai); dùng globulin MD trong 4 ngày đầu",
         "Tiêm MMR ngay vì vaccine sống bảo vệ thai nhi tốt nhất trong 3 tháng đầu",
         "Uống kháng sinh dự phòng 7 ngày để virus quai bị không lây sang thai nhi",
         "Không cần làm gì vì quai bị ở thai phụ không bao giờ ảnh hưởng đến thai"
