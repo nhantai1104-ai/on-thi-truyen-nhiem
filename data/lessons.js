@@ -28,6 +28,6 @@ window.LESSONS_INDEX = [
   { so: 18, ten: "Bệnh dại",                       gt: 19, hieu: 0, vd: 1, cdr: 2, file: "bai-18.js" },
   { so: 19, ten: "Sốt xuất huyết Dengue",          gt: 20, hieu: 1, vd: 1, cdr: 2 },
   { so: 20, ten: "Viêm màng não mủ",               gt: 22, hieu: 1, vd: 1, cdr: 3 },
-  { so: 21, ten: "Nhiễm HIV/AIDS",                 gt: 23, hieu: 0, vd: 1, cdr: 2 },
+  { so: 21, ten: "Nhiễm HIV/AIDS",                 gt: 23, hieu: 0, vd: 1, cdr: 2, file: "bai-21.js" },
   { so: 22, ten: "Bệnh sốt rét thường",            gt: 24, hieu: 0, vd: 1, cdr: 3 }
 ];
