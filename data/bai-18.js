@@ -1,6 +1,6 @@
 /* ============================================================
    BÀI 18 – BỆNH DẠI (giáo trình: Bài 19)
-   Nguồn chính: slide ThS.BS. Nguyễn Thị Kim Duyên (28 slide)
+   Nguồn chính: slide ThS.BS. Nguyễn Thị Kim Duyên (bản 28 slide + bản cập nhật 29 slide)
    Bổ sung: Giáo trình Truyền nhiễm ĐH KTYD Đà Nẵng 2020, tr. 121–128
    [GT] = ý lấy từ giáo trình · [!] = slide và giáo trình khác nhau / cần lưu ý
    ============================================================ */
@@ -8,7 +8,7 @@ addLesson({
   id: "bai-18",
   so: 18,
   ten: "Bệnh dại",
-  nguon: "Slide (28 slide) + Giáo trình tr. 121–128",
+  nguon: "Slide (bản cập nhật) + Giáo trình tr. 121–128",
   mucTieu: [
     "Trình bày nguyên nhân, đường lây, triệu chứng lâm sàng của bệnh dại.",
     "Trình bày chẩn đoán và chẩn đoán phân biệt bệnh dại.",
@@ -79,7 +79,7 @@ addLesson({
           ["**Chó, mèo**", "Thường **3–7 ngày trước khi có dấu hiệu lâm sàng** và **suốt thời kỳ bệnh**. Theo WHO: trong vòng **10 ngày**"],
           ["**Dơi, chồn** (hoang dã)", "Đào thải virus **ít nhất 8 ngày** trước triệu chứng, có thể **tới 18 ngày** trước khi chết"]
         ]},
-        { t: "note", kind: "key", text: "Virus có trong nước bọt chó dại **10 ngày trước khi phát bệnh** → cơ sở để ==theo dõi con vật cắn người== (GT: theo dõi 10 ngày; bảng xử trí trên slide: trong 15 ngày [!])." },
+        { t: "note", kind: "key", text: "Virus có trong nước bọt chó dại **10 ngày trước khi phát bệnh** → cơ sở để ==theo dõi con vật cắn người== (slide bản mới và GT: theo dõi **10 ngày**)." },
         { t: "list", title: "Phương thức lây truyền", items: [
           "Slide: hình ảnh **chó cắn, mèo cắn/cào**.",
           "[GT] **Qua da và niêm mạc bị tổn thương** (dù rất nhỏ): bị súc vật dại **cắn, cào, liếm**, hoặc **khi làm thịt** súc vật dại.",
@@ -239,17 +239,18 @@ addLesson({
           "Tiêm **vaccine uốn ván** và điều trị chống nhiễm khuẩn nếu cần.",
           "[GT] Rửa cơ học và hoá học quan trọng như nhau; hợp chất amoni bậc 4 (benzalkonium 1–4%, cetrimonium 1%) bất hoạt được virus; benzalkonium 0,1% kém xà phòng 20%."
         ]},
-        { t: "table", title: "Chỉ định điều trị dự phòng theo vết cắn và con vật (slide)", head: ["Tình trạng vết cắn", "Con vật lúc cắn", "Trong 15 ngày", "Xử trí"], rows: [
-          ["Da lành", "—", "—", "**Không điều trị**"],
-          ["Da xước **gần TKTW**", "Bình thường", "—", "**Tiêm vaccine**"],
-          ["Da xước **gần TKTW**", "Có triệu chứng dại", "—", "**HTKD + vaccine**"],
-          ["Da xước nhẹ **xa TKTW**", "Bình thường", "—", "**Theo dõi súc vật**"],
-          ["Da xước nhẹ **xa TKTW**", "—", "Ốm, có triệu chứng dại", "**Tiêm vaccine ngay khi con vật có triệu chứng**"],
-          ["Vết xước nhẹ, xa TKTW", "**Không theo dõi được**", "—", "**Tiêm vaccine ngay**"],
-          ["Vết xước nhẹ, xa TKTW", "Có triệu chứng dại", "—", "**HTKD + vaccine**"],
-          ["Vết thương **gần não**, **sâu, nhiều**, vùng **đầu, chi**", "Bình thường **hoặc** không theo dõi được", "—", "==HTKD + vaccine càng sớm càng tốt=="]
+        { t: "table", title: "Phân độ vết thương và chỉ định dự phòng (slide bản mới – áp dụng kể cả động vật đã tiêm phòng)", head: ["Phân độ vết thương", "Con vật lúc cắn", "Con vật trong vòng 10 ngày", "Điều trị dự phòng"], rows: [
+          ["**Độ I**: sờ, cho động vật ăn, **liếm trên da lành**", "—", "—", "==Không điều trị=="],
+          ["**Độ II**: vết xước, vết cào, **liếm trên da tổn thương, niêm mạc**", "Bình thường", "Bình thường", "**Tiêm vaccine ngay**, ==dừng tiêm sau ngày thứ 10=="],
+          ["**Độ II**", "Bình thường", "**Ốm, có triệu chứng dại, mất tích**", "**Tiêm vaccine ngay và đủ liều**"],
+          ["**Độ II**", "**Có triệu chứng dại** hoặc **không theo dõi được**", "—", "**Tiêm vaccine ngay và đủ liều**"],
+          ["**Độ III**: vết cắn/cào **chảy máu** ở vùng **xa thần kinh trung ương**", "Bình thường", "Bình thường", "**Tiêm vaccine ngay**, dừng tiêm sau ngày thứ 10"],
+          ["**Độ III** (xa TKTW)", "Bình thường", "**Ốm, có triệu chứng dại, mất tích**", "**Tiêm vaccine ngay và đủ liều**"],
+          ["**Độ III** (xa TKTW)", "**Có triệu chứng dại** hoặc **không theo dõi được**", "—", "==Tiêm HTKD + vaccine ngay=="],
+          ["**Độ III nặng**: cắn/cào **sâu, nhiều vết**; **gần TKTW** (đầu, mặt, cổ); vùng **nhiều dây thần kinh** (đầu chi, bộ phận sinh dục)", "Bình thường, có triệu chứng dại hoặc không theo dõi được", "—", "==Tiêm HTKD + vaccine ngay (mọi trường hợp)=="]
         ]},
-        { t: "note", kind: "key", text: "Logic bảng: **càng gần não / càng sâu, nhiều / con vật càng nghi dại** → càng phải can thiệp mạnh và sớm. Áp dụng **kể cả với súc vật đã được tiêm phòng**." },
+        { t: "note", kind: "key", text: "Logic bảng: **Độ I → không tiêm**. **Độ II, III → tiêm vaccine NGAY, không chờ theo dõi**; con vật khoẻ suốt **10 ngày** thì **dừng sau ngày 10**, con vật ốm/chết/mất tích thì **tiêm đủ liều**. Cần **HTKD** khi: Độ III mà con vật **có triệu chứng/không theo dõi được**, hoặc vết thương **sâu, nhiều, gần não, vùng nhiều dây thần kinh** (dù con vật khoẻ)." },
+        { t: "note", kind: "warn", text: "[!] Slide bản cũ: “da xước nhẹ xa TKTW, con vật bình thường → **theo dõi súc vật 15 ngày**, chỉ tiêm khi con vật có triệu chứng”. Bản mới (theo WHO/Bộ Y tế): **tiêm vaccine ngay**, theo dõi con vật **10 ngày** để quyết định dừng hay tiêm đủ. Làm bài theo **bản mới**." },
         { t: "list", title: "Đánh giá trước BN nghi phơi nhiễm [GT]", items: [
           "Có tiếp xúc trực tiếp nước bọt/chất có thể chứa virus không? Có ở vùng dịch lưu hành không? Con vật **có bị khiêu khích** khi cắn không?",
           "Tốt nhất **giữ con vật lại theo dõi 10 ngày**; chết hoặc thay đổi hành vi → giết, tìm virus bằng kháng thể huỳnh quang. Con vật chết → gửi **đầu** về Viện Pasteur.",
@@ -337,10 +338,10 @@ addLesson({
       "Vaccine uốn ván ± kháng sinh"
     ]},
     { h: "Chỉ định vaccine / HTKD", d: [
-      "Da lành: không điều trị",
-      "Xa TKTW, con vật bình thường: **theo dõi con vật** (15 ngày theo slide / 10 ngày theo GT)",
-      "Không theo dõi được con vật: **vaccine ngay**",
-      "Con vật có triệu chứng dại **hoặc** vết thương **gần não, sâu, nhiều, đầu chi**: ==HTKD + vaccine càng sớm càng tốt=="
+      "**Độ I** (liếm da lành): không điều trị",
+      "**Độ II** (xước, liếm da tổn thương/niêm mạc): **vaccine ngay**; con vật khoẻ 10 ngày → **dừng sau ngày 10**, ốm/mất tích/không theo dõi được → **đủ liều**",
+      "**Độ III xa TKTW** (cắn chảy máu): vaccine ngay; con vật **có triệu chứng/không theo dõi được → HTKD + vaccine**",
+      "**Độ III sâu, nhiều, gần não, đầu chi, sinh dục**: ==HTKD + vaccine ngay dù con vật khoẻ=="
     ]},
     { h: "Vaccine – liều", d: [
       "Verorab: **IM 0,5 ml × 5** ngày **0, 3, 7, 14, 28**",
@@ -386,9 +387,11 @@ addLesson({
     { q: "Các bước xử lý vết cắn?", a: "Rửa ngay bằng nước xà phòng đặc ~15 phút → rửa nước muối → sát khuẩn cồn 70°/cồn iốt → đến cơ sở tiêm chủng; tiêm vaccine uốn ván, kháng sinh nếu cần." },
     { q: "Khi nào được khâu vết thương do chó cắn?", a: "Chỉ khâu khi vết cắn đã quá 5 ngày." },
     { q: "Những điều không được làm sau khi bị chó cắn?", a: "Không dùng thuốc nam, không tự chữa, không nhờ thầy lang; hạn chế làm dập vết thương, không băng kín." },
-    { q: "Da xước nhẹ xa TKTW, con vật bình thường?", a: "Theo dõi súc vật; tiêm vaccine ngay khi con vật có triệu chứng dại trong 15 ngày." },
-    { q: "Không theo dõi được con vật, vết xước nhẹ xa TKTW?", a: "Tiêm vaccine ngay." },
-    { q: "Khi nào phải tiêm cả HTKD và vaccine?", a: "Con vật có triệu chứng dại, hoặc vết thương gần não, sâu, nhiều, vùng đầu chi (dù con vật bình thường hay không theo dõi được) – càng sớm càng tốt." },
+    { q: "Phân độ I, II, III vết thương do động vật?", a: "Độ I: sờ, cho ăn, liếm trên da lành. Độ II: vết xước, cào, liếm trên da tổn thương, niêm mạc. Độ III: vết cắn/cào chảy máu; nặng nhất khi sâu, nhiều vết, gần TKTW (đầu, mặt, cổ) hoặc vùng nhiều dây thần kinh (đầu chi, sinh dục)." },
+    { q: "Độ II, con vật bình thường lúc cắn?", a: "Tiêm vaccine ngay; nếu con vật bình thường suốt 10 ngày thì dừng tiêm sau ngày thứ 10; nếu ốm, có triệu chứng dại, mất tích thì tiêm đủ liều." },
+    { q: "Độ III xa TKTW, khi nào cần thêm HTKD?", a: "Khi con vật có triệu chứng dại hoặc không theo dõi được → tiêm HTKD + vaccine ngay." },
+    { q: "Độ II, không theo dõi được con vật?", a: "Tiêm vaccine ngay và đủ liều." },
+    { q: "Khi nào phải tiêm cả HTKD và vaccine?", a: "Độ III mà con vật có triệu chứng dại/không theo dõi được; hoặc vết cắn sâu, nhiều vết, gần TKTW (đầu, mặt, cổ), vùng nhiều dây thần kinh (đầu chi, sinh dục) dù con vật bình thường – tiêm ngay." },
     { q: "Phác đồ tiêm bắp Verorab?", a: "0,5 ml × 5 liều vào ngày 0, 3, 7, 14, 28." },
     { q: "Phác đồ tiêm trong da Verorab?", a: "0,1 ml × 8 liều: ngày 0, 3, 7 mỗi ngày 2 liều ở 2 vị trí vùng cơ delta; ngày 28 và 90 mỗi ngày 1 liều." },
     { q: "Liều và cách tiêm huyết thanh kháng dại (GT)?", a: "20 UI/kg (nguồn người) hoặc 40 UI/kg (nguồn ngựa); nửa tiêm quanh vết thương, nửa tiêm mông." },
@@ -426,7 +429,7 @@ addLesson({
         "Chó mang virus dại suốt đời không triệu chứng, nên không bao giờ chết vì bệnh dại cả",
         "Virus dại chỉ có trong máu chó, nên người bị lây khi vết cắn làm chảy máu của chính con chó"
       ], a: 0,
-      g: "Ở chó, mèo, virus có trong nước bọt thường 3–7 ngày trước khi có dấu hiệu lâm sàng và suốt thời kỳ bệnh; WHO: trong vòng 10 ngày. Vì vậy theo dõi con vật cắn người khoảng 10 ngày (slide: 15 ngày)." },
+      g: "Ở chó, mèo, virus có trong nước bọt thường 3–7 ngày trước khi có dấu hiệu lâm sàng và suốt thời kỳ bệnh; WHO: trong vòng 10 ngày. Vì vậy theo dõi con vật cắn người 10 ngày (bảng phân độ slide bản mới)." },
 
     { c: "Nam 45 tuổi được người nhà đưa vào viện: sốt, vã mồ hôi, sùi bọt mép. Khi điều dưỡng đưa cốc nước, anh hoảng hốt, co thắt họng, gạt đi dù rất khát; quạt bật lên anh cũng co giật. Giữa các cơn anh trả lời tỉnh táo.",
       q: "Đặc điểm nào phù hợp nhất với dại thể hung dữ – co cứng?",
@@ -519,44 +522,44 @@ addLesson({
       g: "Xử lý vết thương: rửa ngay thật kỹ bằng nước xà phòng đặc, nước muối, bôi cồn/cồn iốt để giảm lượng virus; chỉ khâu vết thương trong trường hợp vết cắn đã quá 5 ngày; tiêm vaccine uốn ván và chống nhiễm khuẩn nếu cần." },
 
     { c: "Bà 60 tuổi bị chó nhà liếm lên mu bàn tay, da hoàn toàn lành, không trầy xước. Con chó vẫn khoẻ mạnh.",
-      q: "Chỉ định dự phòng theo bảng trên slide?",
+      q: "Chỉ định dự phòng theo bảng phân độ trên slide?",
       o: [
-        "Không cần điều trị dự phòng vì da còn lành, virus không xâm nhập qua da nguyên vẹn",
-        "Tiêm vaccine dại ngay 5 mũi vì nước bọt của chó luôn chứa virus dại ở mọi thời điểm",
-        "Tiêm huyết thanh kháng dại kèm vaccine vì bàn tay là vùng giàu dây thần kinh, mạch máu",
-        "Theo dõi con chó trong 15 ngày rồi tiêm huyết thanh kháng dại nếu chó vẫn khoẻ mạnh"
+        "Độ I – không cần điều trị dự phòng vì da lành, virus không vào qua da nguyên vẹn",
+        "Độ II – tiêm vaccine dại ngay và đủ liều vì nước bọt chó luôn chứa virus dại",
+        "Độ III – tiêm huyết thanh kháng dại kèm vaccine vì bàn tay là vùng nhiều thần kinh",
+        "Độ II – theo dõi con chó 10 ngày, chó vẫn khoẻ thì tiêm huyết thanh kháng dại"
       ], a: 0,
-      g: "Bảng chỉ định: da lành → không điều trị. Virus lây qua da và niêm mạc bị tổn thương (dù rất nhỏ)." },
+      g: "Độ I: sờ, cho động vật ăn, liếm trên da lành → không điều trị. Virus lây qua da và niêm mạc bị tổn thương (dù rất nhỏ)." },
 
     { c: "Chị 32 tuổi bị chó nhà cắn xước nhẹ ở mắt cá chân; con chó khoẻ mạnh lúc cắn và được nhốt theo dõi. Ngày thứ 6, con chó bỏ ăn, lấm lét, nằm xó tối rồi cắn cả chủ.",
-      q: "Xử trí đúng theo bảng trên slide?",
+      q: "Xử trí đúng theo bảng phân độ trên slide (bản mới)?",
       o: [
-        "Lúc đầu theo dõi con vật; nay chó có triệu chứng dại nên phải tiêm vaccine ngay cho chị",
-        "Không cần làm gì vì con chó khoẻ mạnh lúc cắn, triệu chứng xuất hiện sau đó thì không lây",
-        "Chỉ tiêm vaccine uốn ván vì vết xước nhẹ xa thần kinh trung ương, không nguy cơ dại",
-        "Chờ con chó chết hẳn rồi gửi đầu về Viện Pasteur, có kết quả dương tính mới tiêm phòng"
+        "Độ II: lẽ ra tiêm vaccine ngay từ đầu; nay chó có triệu chứng trong 10 ngày nên phải tiêm đủ liều",
+        "Không cần làm gì vì con chó khoẻ mạnh lúc cắn, triệu chứng xuất hiện sau đó thì không còn lây",
+        "Chỉ tiêm vaccine uốn ván vì vết xước nhẹ xa thần kinh trung ương, hoàn toàn không có nguy cơ dại",
+        "Chờ con chó chết hẳn rồi gửi đầu về Viện Pasteur, có kết quả dương tính mới bắt đầu tiêm phòng"
       ], a: 0,
-      g: "Da xước nhẹ xa TKTW, con vật bình thường → theo dõi súc vật; trong 15 ngày con vật ốm, có triệu chứng dại → tiêm vaccine ngay khi con vật có triệu chứng. Thay đổi tính nết (lấm lét, nằm xó tối) là dấu hiệu chó dại." },
+      g: "Độ II (vết xước), con vật bình thường lúc cắn → tiêm vaccine ngay; nếu trong 10 ngày con vật ốm, có triệu chứng dại, mất tích → tiêm đủ liều (khoẻ suốt 10 ngày mới được dừng sau ngày 10). Thay đổi tính nết (lấm lét, nằm xó tối) là dấu hiệu chó dại." },
 
     { c: "Anh 22 tuổi bị một con chó hoang lạ cắn xước nhẹ ở bắp chân rồi con chó bỏ chạy, không tìm lại được.",
       q: "Chỉ định đúng?",
       o: [
         "Tiêm vaccine dại ngay vì không theo dõi được con vật",
-        "Chỉ cần tự theo dõi bản thân 15 ngày, có sốt mới đi tiêm",
+        "Chỉ cần tự theo dõi bản thân 10 ngày, có sốt mới đi tiêm",
         "Không cần tiêm vì vết xước nhẹ và xa thần kinh trung ương",
         "Chỉ tiêm huyết thanh kháng dại, không cần tiêm vaccine dại"
       ], a: 0,
-      g: "Bảng: vết xước nhẹ xa TKTW, không theo dõi được con vật → tiêm vaccine ngay. Nếu con vật có triệu chứng dại → HTKD + vaccine. GT: con vật không rõ tung tích, tấn công không bị khiêu khích → coi như có nguy cơ dại." },
+      g: "Độ II (vết xước nhẹ), không theo dõi được con vật → tiêm vaccine ngay và đủ liều. Nếu vết cắn chảy máu (độ III) mà không theo dõi được con vật → HTKD + vaccine. GT: con vật không rõ tung tích, tấn công không bị khiêu khích → coi như có nguy cơ dại." },
 
     { c: "Bé gái 6 tuổi bị chó cắn nhiều vết sâu ở mặt và đầu. Con chó của nhà, hiện vẫn khoẻ mạnh và được nhốt theo dõi.",
       q: "Xử trí dự phòng đúng nhất?",
       o: [
         "Tiêm huyết thanh kháng dại và vaccine càng sớm càng tốt, dù con chó hiện vẫn khoẻ",
-        "Theo dõi con chó 15 ngày, chỉ tiêm vaccine khi con chó bắt đầu xuất hiện triệu chứng dại",
+        "Theo dõi con chó 10 ngày, chỉ tiêm vaccine khi con chó bắt đầu xuất hiện triệu chứng dại",
         "Chỉ tiêm vaccine dại vì con chó vẫn khoẻ, không cần huyết thanh kháng dại kèm theo",
         "Không cần tiêm phòng vì chó nhà luôn an toàn, chỉ cần khâu kín vết thương ở mặt"
       ], a: 0,
-      g: "Vết thương gần não, sâu, nhiều, vùng đầu chi, con vật bình thường hoặc không theo dõi được → tiêm HTKD và vaccine càng sớm càng tốt. Vết cắn ở mặt – đầu cho thời gian ủ bệnh ngắn (trẻ em 9–12 ngày) nên không thể chờ theo dõi." },
+      g: "Độ III nặng: vết cắn sâu, nhiều vết, gần TKTW (đầu, mặt, cổ) → tiêm HTKD và vaccine ngay dù con vật bình thường. Vết cắn ở mặt – đầu cho thời gian ủ bệnh ngắn (trẻ em 9–12 ngày) nên không thể chờ theo dõi." },
 
     { c: "Bác sĩ giải thích cho gia đình bệnh nhi bị cắn sâu ở mặt vì sao phải tiêm thêm huyết thanh kháng dại quanh vết thương, ngoài vaccine.",
       q: "Lời giải thích đúng về cơ chế là:",
@@ -646,6 +649,15 @@ addLesson({
         "An toàn: virus dại chỉ tồn tại trong máu, không bao giờ có trong nước bọt của người bệnh",
         "Nguy hiểm: virus chịu nhiệt rất tốt, cần hấp ở 121 °C trong 60 phút mới bất hoạt được"
       ], a: 0,
-      g: "Virus sức đề kháng kém với xà phòng, cồn, 60 °C/5 phút, 100 °C/1 phút; nhưng ở nhiệt độ phòng sống 1–2 tuần → đồ vật dính nước bọt chó dại, người bị dại được coi là nguy hiểm." }
+      g: "Virus sức đề kháng kém với xà phòng, cồn, 60 °C/5 phút, 100 °C/1 phút; nhưng ở nhiệt độ phòng sống 1–2 tuần → đồ vật dính nước bọt chó dại, người bị dại được coi là nguy hiểm." },
+    { c: "Anh 35 tuổi bị chó lạ cắn một vết chảy máu ở cẳng chân, con chó chạy mất không tìm được. Vết thương đã được rửa xà phòng 15 phút và sát khuẩn.",
+      q: "Chỉ định dự phòng đúng theo bảng phân độ (slide bản mới)?",
+      o: [
+        "Độ III xa TKTW, không theo dõi được con vật: tiêm HTKD và vaccine ngay",
+        "Độ II, không theo dõi được con vật: chỉ tiêm vaccine dại ngay và đủ liều",
+        "Độ I vì vết thương xa não: không cần tiêm, chỉ cần theo dõi bản thân",
+        "Độ III: tiêm vaccine ngay rồi dừng sau ngày thứ 10 nếu anh vẫn khoẻ"
+      ], a: 0,
+      g: "Vết cắn/cào chảy máu = độ III. Ở vùng xa TKTW: con vật có triệu chứng dại hoặc không theo dõi được → tiêm huyết thanh kháng dại và vaccine ngay. Dừng sau ngày 10 chỉ áp dụng khi con vật được theo dõi và vẫn bình thường suốt 10 ngày." }
   ]
 });
