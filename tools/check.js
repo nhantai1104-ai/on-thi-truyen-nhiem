@@ -27,7 +27,10 @@ for (const l of lessons) {
     if (len[q.a] === mx && mx - [...len].sort((a, b) => b - a)[1] > 6) errs.push("đáp án đúng dài nhất rõ rệt");
     if (errs.length) { bad++; console.log(`${l.id} câu ${i + 1}: ${errs.join("; ")}`); }
   });
-  console.log(`${l.id}: ${l.tn.length} câu trắc nghiệm, ${l.the.length} flashcard, ${l.phan.length} phần`);
+  const rk = [0, 0, 0, 0];
+  (l.tn || []).forEach((q) => { const len = q.o.map((s) => [...s].length); rk[[...len].sort((a, b) => b - a).indexOf(len[q.a])]++; });
+  console.log(`${l.id}: ${l.tn.length} câu trắc nghiệm, ${l.the.length} flashcard, ${l.phan.length} phần · vị trí độ dài đáp án đúng (dài nhất→ngắn nhất): ${rk.join("/")}`);
+  if (rk[0] > l.tn.length * 0.45 || rk[3] > l.tn.length * 0.45) console.log(`  ⚠ ${l.id}: đáp án đúng thường dài nhất/ngắn nhất – nên cân lại`);
 }
 console.log(bad ? `\n${bad} câu cần sửa.` : "\nTất cả đạt.");
 process.exit(bad ? 1 : 0);
