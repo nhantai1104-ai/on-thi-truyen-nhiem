@@ -23,7 +23,7 @@ window.LESSONS_INDEX = [
   { so: 13, ten: "Bệnh lỵ trực khuẩn",             gt: 14, hieu: 1, vd: 1, cdr: 3, file: "bai-13.js" },
   { so: 14, ten: "Bệnh lỵ amip",                   gt: 15, hieu: 0, vd: 1, cdr: 3, file: "bai-14.js" },
   { so: 15, ten: "Viêm gan virus cấp",             gt: 16, hieu: 1, vd: 1, cdr: 2 },
-  { so: 16, ten: "Bệnh sốt mò",                    gt: 17, hieu: 0, vd: 1, cdr: 3 },
+  { so: 16, ten: "Bệnh sốt mò",                    gt: 17, hieu: 0, vd: 1, cdr: 3, file: "bai-16.js" },
   { so: 17, ten: "Bệnh uốn ván",                   gt: 18, hieu: 1, vd: 1, cdr: 3, file: "bai-17.js" },
   { so: 18, ten: "Bệnh dại",                       gt: 19, hieu: 0, vd: 1, cdr: 2, file: "bai-18.js" },
   { so: 19, ten: "Sốt xuất huyết Dengue",          gt: 20, hieu: 1, vd: 1, cdr: 2 },
