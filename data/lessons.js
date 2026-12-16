@@ -17,7 +17,7 @@ window.LESSONS_INDEX = [
   { so: 7,  ten: "Bệnh quai bị",                   gt: 7,  hieu: 0, vd: 1, cdr: 2 },
   { so: 8,  ten: "Bệnh ho gà",                     gt: 9,  hieu: 0, vd: 1, cdr: 2 },
   { so: 9,  ten: "Bệnh bạch hầu",                  gt: 10, hieu: 0, vd: 1, cdr: 3 },
-  { so: 10, ten: "Bệnh thương hàn",                gt: 11, hieu: 1, vd: 1, cdr: 3 },
+  { so: 10, ten: "Bệnh thương hàn",                gt: 11, hieu: 1, vd: 1, cdr: 3, file: "bai-10.js" },
   { so: 11, ten: "Bệnh bại liệt",                  gt: 12, hieu: 0, vd: 1, cdr: 2 },
   { so: 12, ten: "Bệnh tả",                        gt: 13, hieu: 1, vd: 1, cdr: 2, file: "bai-12.js" },
   { so: 13, ten: "Bệnh lỵ trực khuẩn",             gt: 14, hieu: 1, vd: 1, cdr: 3, file: "bai-13.js" },
