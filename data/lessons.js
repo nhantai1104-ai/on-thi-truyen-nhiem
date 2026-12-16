@@ -12,7 +12,7 @@ window.LESSONS_INDEX = [
   { so: 2,  ten: "Nhiễm khuẩn huyết",              gt: 2,  hieu: 1, vd: 1, cdr: 3 },
   { so: 3,  ten: "Sốc nhiễm khuẩn",                gt: 3,  hieu: 0, vd: 1, cdr: 3 },
   { so: 4,  ten: "Nhiễm virus đường hô hấp cấp",   gt: 4,  hieu: 0, vd: 1, cdr: 2 },
-  { so: 5,  ten: "Bệnh thuỷ đậu",                  gt: 5,  hieu: 0, vd: 1, cdr: 2 },
+  { so: 5,  ten: "Bệnh thuỷ đậu",                  gt: 5,  hieu: 0, vd: 1, cdr: 2, file: "bai-05.js" },
   { so: 6,  ten: "Bệnh cúm",                       gt: 6,  hieu: 0, vd: 1, cdr: 2, file: "bai-06.js" },
   { so: 7,  ten: "Bệnh quai bị",                   gt: 7,  hieu: 0, vd: 1, cdr: 2 },
   { so: 8,  ten: "Bệnh ho gà",                     gt: 9,  hieu: 0, vd: 1, cdr: 2, file: "bai-08.js" },
