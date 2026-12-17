@@ -8,10 +8,10 @@ function addLesson(l) { window.LESSON_DATA[l.id] = l; }
 window.EXAM = { tong: 30, hieu: 9, vd: 21, diem: "0,33 điểm/câu" };
 
 window.LESSONS_INDEX = [
-  { so: 1,  ten: "Đại cương về bệnh truyền nhiễm", gt: 1,  hieu: 1, vd: 0, cdr: 1 },
+  { so: 1,  ten: "Đại cương về bệnh truyền nhiễm", gt: 1,  hieu: 1, vd: 0, cdr: 1, file: "bai-01.js" },
   { so: 2,  ten: "Nhiễm khuẩn huyết",              gt: 2,  hieu: 1, vd: 1, cdr: 3, file: "bai-02.js" },
   { so: 3,  ten: "Sốc nhiễm khuẩn",                gt: 3,  hieu: 0, vd: 1, cdr: 3, file: "bai-03.js" },
-  { so: 4,  ten: "Nhiễm virus đường hô hấp cấp",   gt: 4,  hieu: 0, vd: 1, cdr: 2 },
+  { so: 4,  ten: "Nhiễm virus đường hô hấp cấp",   gt: 4,  hieu: 0, vd: 1, cdr: 2, file: "bai-04.js" },
   { so: 5,  ten: "Bệnh thuỷ đậu",                  gt: 5,  hieu: 0, vd: 1, cdr: 2, file: "bai-05.js" },
   { so: 6,  ten: "Bệnh cúm",                       gt: 6,  hieu: 0, vd: 1, cdr: 2, file: "bai-06.js" },
   { so: 7,  ten: "Bệnh quai bị",                   gt: 7,  hieu: 0, vd: 1, cdr: 2, file: "bai-07.js" },
@@ -29,5 +29,5 @@ window.LESSONS_INDEX = [
   { so: 19, ten: "Sốt xuất huyết Dengue",          gt: 20, hieu: 1, vd: 1, cdr: 2, file: "bai-19.js" },
   { so: 20, ten: "Viêm màng não mủ",               gt: 22, hieu: 1, vd: 1, cdr: 3, file: "bai-20.js" },
   { so: 21, ten: "Nhiễm HIV/AIDS",                 gt: 23, hieu: 0, vd: 1, cdr: 2, file: "bai-21.js" },
-  { so: 22, ten: "Bệnh sốt rét thường",            gt: 24, hieu: 0, vd: 1, cdr: 3 }
+  { so: 22, ten: "Bệnh sốt rét thường",            gt: 24, hieu: 0, vd: 1, cdr: 3, file: "bai-22.js" }
 ];
